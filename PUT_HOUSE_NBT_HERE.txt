@@ -1,0 +1,1 @@
+Place your real darger_house.nbt file in this folder. Create it with a Structure Block in Minecraft 1.21.4.

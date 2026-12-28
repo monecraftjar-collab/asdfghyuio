@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "darger",
+  "version": "${version}",
+  "name": "Darger",
+  "description": "A hero powers and quests mod for Minecraft 1.21.4.",
+  "authors": ["Darger"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.darger.DargerMod"],
+    "client": ["dev.darger.client.DargerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
